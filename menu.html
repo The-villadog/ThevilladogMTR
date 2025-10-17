@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menú - The VillaDog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">The VillaDog</div>
+    <div class="subtitle">Calle 60 #6-26, B. Castellana, Montería - Córdoba</div>
+  </header>
+
+  <main class="container layout">
+    <div class="menu-column">
+      <h2 class="menu-title">Menú</h2>
+
+      <!-- Botones de categoría (expandir en la misma página) -->
+      <div class="category-buttons">
+        <button class="cat-btn" data-cat="perros">Perros</button>
+        <button class="cat-btn" data-cat="hamburguesas">Hamburguesas</button>
+        <button class="cat-btn" data-cat="bebidas">Bebidas</button>
+        <button class="cat-btn" data-cat="agua">Agua</button>
+      </div>
+
+      <!-- Aquí se renderizan los productos de la categoría seleccionada -->
+      <div id="products" class="products-grid"></div>
+    </div>
+
+    <aside class="sidebar">
+      <h3>Tu pedido</h3>
+      <div id="cart-items">Carrito vacío</div>
+
+      <div class="form-field">
+        <label>Nombre *</label>
+        <input id="cust-name" required placeholder="Tu nombre completo">
+      </div>
+
+      <div class="form-field">
+        <label>Dirección *</label>
+        <input id="cust-address" required placeholder="Dirección de entrega">
+      </div>
+
+      <div class="form-field">
+        <label>Teléfono *</label>
+        <input id="cust-phone" required placeholder="Número de contacto">
+      </div>
+
+      <div class="form-field">
+        <label>Método de pago</label>
+        <select id="pay-method">
+          <option>Efectivo</option>
+          <option>Transferencia</option>
+          <option>Tarjeta</option>
+        </select>
+      </div>
+
+      <button id="checkout" class="add-btn" style="width:100%;margin-top:10px;">Hacer pedido</button>
+      <p class="small" style="margin-top:10px">Gracias por preferir The VillaDog 🍔❤️</p>
+    </aside>
+  </main>
+
+  <div class="cart" id="cartButton">Carrito <span class="count" id="cartCount">0</span></div>
+  <a class="whatsapp-float" id="waFloat" href="#" aria-label="WhatsApp">💬</a>
+
+  <!-- Notificación flotante -->
+  <div id="toast" class="toast">✅ Producto agregado al carrito</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
